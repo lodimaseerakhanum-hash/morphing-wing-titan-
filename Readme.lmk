@@ -40,14 +40,12 @@ This work is carried out as a B.Tech Major Project (2026–2027) at the **Visves
 * **Model Validation:** Solver setup and meshing methodology validated in ANSYS Fluent against published research literature for a 14° downward-morphed NACA 0012 airfoil.
 
 ## Repository Structure
-```text
-morphing-wing-titan-atmosphere-cfd/
-├── matlab/
-│   ├── naca0012_tem4.m       # 4° trailing-edge morphed airfoil coordinate script
-│   ├── naca0012_tem8.m       # 8° trailing-edge morphed airfoil coordinate script
-│   └── naca0012_tem12.m      # 12° trailing-edge morphed airfoil coordinate script
-├── results/
-│   ├── contours/             # Pressure, velocity, streamline contours, mesh & geometry views
-│   └── plots/                # CL, CD, and L/D comparison graphs
-└── README.md
+* **[`matlab/`](matlab/)** – Custom airfoil coordinate generation scripts:
+  * [`naca0012_tem4.m`](matlab/naca0012_tem4.m) (4° trailing-edge morphing)
+  * [`naca0012_tem8.m`](matlab/naca0012_tem8.m) (8° trailing-edge morphing)
+  * [`naca0012_tem12.m`](matlab/naca0012_tem12.m) (12° trailing-edge morphing)
+* **[`results/contours/`](results/contours/)** – Pressure, velocity, streamline contours, mesh, and geometry views
+* **[`results/plots/`](results/plots/)** – $C_L$, $C_D$, and $L/D$ comparison graphs
+* **[`README.md`](README.md)** – Project overview, methodology, and key findings
+
 
