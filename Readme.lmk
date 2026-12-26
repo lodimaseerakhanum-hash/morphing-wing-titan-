@@ -22,7 +22,7 @@ This work is carried out as a B.Tech Major Project (2026–2027) at the **Visves
 * **Specific Heat ($c_p$):** `1040 J/(kg·K)`
 
 ## Tools & Numerical Methodology
-* **Coordinate Generation:** Custom **MATLAB** scripts for baseline and smooth trailing-edge morphed airfoil coordinates
+* **Coordinate Generation:** Custom **MATLAB** scripts for smooth trailing-edge morphed airfoil coordinates (`4°`, `8°`, and `12°`)
 * **3D CAD Modeling:** **Solid Edge 2026**
 * **CFD Solver:** **ANSYS Fluent** (Pressure-based steady **SST $k$-$\omega$** turbulence model, Coupled pressure-velocity scheme, Energy equation enabled)
 * **Boundary Conditions:**
@@ -32,25 +32,22 @@ This work is carried out as a B.Tech Major Project (2026–2027) at the **Visves
   * Total Elements: `3,114,643`
   * Global Element Size: `1000 mm` | Wing Surface Size: `30 mm`
   * Inflation Layers: `2 mm` first layer height, `6` max prism layers
-  * Mesh Quality: Max skewness `0.75976`, Min orthogonal quality `0.24033`
+  * Mesh Quality: Max skewness `0.8421`, Min orthogonal quality `0.1542`
 
 ## Key Results
 * **Peak $L/D$ Improvement:** The **4° morphed wing** achieved a **+6.2%** gain in peak lift-to-drag ratio over the baseline NACA 0012 wing.
 * **Maximum Lift Coefficient:** The **8° morphed wing** achieved approximately **2× higher $C_{L,\max}$** compared to the baseline.
 * **Model Validation:** Solver setup and meshing methodology validated in ANSYS Fluent against published research literature for a 14° downward-morphed NACA 0012 airfoil.
 
-## Visual Results
-*(Replace these placeholder paths after uploading your plots and contours into `results/`)*
-![CL vs AoA Comparison](results/plots/cl_comparison.png)
-![L/D Ratio Comparison](results/plots/ld_comparison.png)
-![Velocity Contour](results/contours/velocity_contour.png)
-
 ## Repository Structure
 ```text
-├── matlab/          # Airfoil & trailing-edge morphing coordinate scripts (.m)
-├── cad/             # Wing CAD files (.STEP / screenshots)
+morphing-wing-titan-atmosphere-cfd/
+├── matlab/
+│   ├── naca0012_tem4.m       # 4° trailing-edge morphed airfoil coordinate script
+│   ├── naca0012_tem8.m       # 8° trailing-edge morphed airfoil coordinate script
+│   └── naca0012_tem12.m      # 12° trailing-edge morphed airfoil coordinate script
 ├── results/
-│   ├── plots/       # CL, CD, and L/D comparison graphs (.png)
-│   ├── contours/    # Pressure, velocity, and streamline contours (.png)
-│   └── summary_data.csv
-└── docs/            # Project report & presentation PDF
+│   ├── contours/             # Pressure, velocity, streamline contours, mesh & geometry views
+│   └── plots/                # CL, CD, and L/D comparison graphs
+└── README.md
+
